@@ -1,0 +1,88 @@
+# ---------------------------
+# Python
+# ---------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg
+*.egg-info/
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Packages
+*.whl
+
+# Python bytecode
+*.py[cod]
+
+# ---------------------------
+# Jupyter Notebooks
+# ---------------------------
+.ipynb_checkpoints/
+*.nbconvert/
+
+# Jupyter notebook hidden files
+*.ipynb~
+*.checkpoint.ipynb
+
+# ---------------------------
+# Spark / Big Data
+# ---------------------------
+metastore_db/
+derby.log
+spark-warehouse/
+*.crc
+*.snappy
+*.avro
+*.parquet
+*.orc
+*.delta
+*.log
+*.out
+*.eventlog
+
+# Hadoop temp files
+_tmp/
+*.tmp
+
+# ---------------------------
+# Data files (ignore large datasets)
+# ---------------------------
+*.csv
+*.tsv
+*.json
+*.xml
+*.txt
+*.xlsx
+*.xls
+*.zip
+*.gz
+*.bz2
+*.pickle
+*.pkl
+
+# Allow small sample datasets (uncomment if needed)
+#!data/sample.csv
+
+# ---------------------------
+# IDE / Editor files
+# ---------------------------
+
+# PyCharm
+.idea/
+
+# VSCode
+.vscode/
+
+# ---------------------------
+# System files
+# ---------------------------
+.DS_Store
+Thumbs.db
